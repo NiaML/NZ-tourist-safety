@@ -76,6 +76,24 @@ export default function Home() {
         </Link>
       </section>
 
+      {/* ── Emergency wallpaper entry ─────────────────────────────── */}
+      <section className="w-full px-4 pb-10">
+        <Link
+          href="/wallpaper"
+          className="block max-w-md mx-auto rounded-xl border border-zinc-200 bg-white p-5 hover:border-zinc-400 hover:shadow-sm transition-all active:scale-[0.98]"
+        >
+          <h2 className="text-lg font-semibold text-zinc-900">
+            {t("wallpaperSection.title")}
+          </h2>
+          <p className="text-sm text-zinc-500 mt-1">
+            {t("wallpaperSection.subtitle")}
+          </p>
+          <span className="inline-block mt-3 text-sm font-medium text-zinc-900">
+            {t("wallpaperSection.cta")} →
+          </span>
+        </Link>
+      </section>
+
       {/* ── Footer ─────────────────────────────────────────────────── */}
       <footer className="px-4 py-6 text-center text-xs text-zinc-400 border-t border-zinc-100">
         {APP_NAME} · {t("footer")}
