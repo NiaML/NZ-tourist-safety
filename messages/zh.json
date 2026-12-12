@@ -21,7 +21,26 @@
       "healthline": "健康热线",
       "healthlineDesc": "24/7 免费健康咨询"
     },
-    "footer": "新西兰旅行者安全指南"
+    "footer": "新西兰旅行者安全指南",
+    "courseSection": {
+      "title": "防御性驾驶课程",
+      "subtitle": "通过互动式 3D 驾驶模拟器学习新西兰道路规则。",
+      "cta": "开始学习"
+    }
+  },
+  "course": {
+    "title": "防御性驾驶课程",
+    "subtitle": "通过理论和模拟掌握新西兰道路规则",
+    "gamePlaceholder": "3D 驾驶模拟器加载区域 — Three.js 将挂载在此处",
+    "backHome": "← 返回首页",
+    "backToCourse": "课程首页",
+    "practiceTitle": "练习模式",
+    "practiceDesc": "乱序出题、可跳过、可看提示、即时反馈答案。",
+    "testTitle": "模拟考试",
+    "testDesc": "考试模拟 — 无提示，交卷后才显示成绩。",
+    "driveTitle": "驾驶模拟器",
+    "driveDesc": "3D 互动路面练习（即将上线）。",
+    "driveSubtitle": "在真实驾驶环境中练习"
   },
   "auth": {
     "loginTitle": "欢迎回来",
