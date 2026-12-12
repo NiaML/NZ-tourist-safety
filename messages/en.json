@@ -26,6 +26,11 @@
       "title": "Defensive Driving Course",
       "subtitle": "Learn New Zealand road rules with an interactive 3D driving simulator.",
       "cta": "Start Learning"
+    },
+    "wallpaperSection": {
+      "title": "Emergency Wallpaper",
+      "subtitle": "Generate a phone wallpaper with your blood type, height, weight, and emergency contact.",
+      "cta": "Create Wallpaper"
     }
   },
   "course": {
