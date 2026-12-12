@@ -1,0 +1,50 @@
+{
+  "banner": {
+    "emergency": "紧急情况？请拨打 111 — 警察、消防及救护"
+  },
+  "nav": {
+    "signIn": "登录",
+    "signUp": "注册"
+  },
+  "home": {
+    "heroTitle": "在新西兰保持安全",
+    "heroSubtitle": "为游客提供的重要安全信息 — 丛林徒步、海滩危险、道路规则及新西兰各地的紧急联系方式。",
+    "ctaGetStarted": "立即开始",
+    "ctaCall111": "🚨 立即拨打 111",
+    "emergencyTitle": "紧急电话",
+    "callButton": "拨打",
+    "contacts": {
+      "emergency": "紧急",
+      "emergencyDesc": "警察 · 消防 · 救护",
+      "policeNonUrgent": "警察（非紧急）",
+      "policeNonUrgentDesc": "报告非紧急犯罪",
+      "healthline": "健康热线",
+      "healthlineDesc": "24/7 免费健康咨询"
+    },
+    "footer": "新西兰旅行者安全指南"
+  },
+  "auth": {
+    "loginTitle": "欢迎回来",
+    "loginSubtitle": "登录您的账户以查看安全记录。",
+    "signupTitle": "创建账户",
+    "signupSubtitle": "注册以开始追踪您的安全测试结果。",
+    "nameLabel": "姓名",
+    "emailLabel": "邮箱",
+    "passwordLabel": "密码",
+    "signInButton": "登录",
+    "signUpButton": "创建账户",
+    "noAccount": "还没有账户？",
+    "hasAccount": "已有账户？",
+    "signUpLink": "注册",
+    "signInLink": "登录",
+    "signedOut": "您已成功退出登录。"
+  },
+  "errors": {
+    "notFoundTitle": "404",
+    "notFoundDesc": "此页面不存在。",
+    "notFoundCta": "返回首页",
+    "somethingWrong": "出现问题",
+    "somethingWrongDesc": "发生意外错误，请重试。",
+    "tryAgain": "重试"
+  }
+}

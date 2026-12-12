@@ -1,0 +1,50 @@
+{
+  "banner": {
+    "emergency": "Emergency? Call 111 — Police, Fire & Ambulance"
+  },
+  "nav": {
+    "signIn": "Sign in",
+    "signUp": "Sign up"
+  },
+  "home": {
+    "heroTitle": "Stay Safe in New Zealand",
+    "heroSubtitle": "Essential safety information for tourists — bush walks, beach hazards, road rules, and emergency contacts across Aotearoa.",
+    "ctaGetStarted": "Get Started",
+    "ctaCall111": "🚨 Call 111 Now",
+    "emergencyTitle": "Emergency Numbers",
+    "callButton": "Call",
+    "contacts": {
+      "emergency": "Emergency",
+      "emergencyDesc": "Police · Fire · Ambulance",
+      "policeNonUrgent": "Police (non-urgent)",
+      "policeNonUrgentDesc": "Report non-emergency crimes",
+      "healthline": "Healthline",
+      "healthlineDesc": "24/7 free health advice"
+    },
+    "footer": "Safety guidance for travellers in NZ"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to your account to view your safety records.",
+    "signupTitle": "Create your account",
+    "signupSubtitle": "Register to start tracking your safety test results.",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "signInButton": "Sign In",
+    "signUpButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUpLink": "Sign up",
+    "signInLink": "Sign in",
+    "signedOut": "You have been signed out."
+  },
+  "errors": {
+    "notFoundTitle": "404",
+    "notFoundDesc": "This page could not be found.",
+    "notFoundCta": "Go home",
+    "somethingWrong": "Something went wrong",
+    "somethingWrongDesc": "An unexpected error occurred. Please try again.",
+    "tryAgain": "Try again"
+  }
+}

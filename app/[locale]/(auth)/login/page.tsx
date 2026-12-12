@@ -1,21 +1,24 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { AuthForm } from "@/components/ui/AuthForm";
 
-export default function SignupPage() {
+export default function LoginPage() {
+  const t = useTranslations("auth");
+
   return (
     <div className="flex flex-1 flex-col items-center justify-center py-20 px-4">
       <div className="w-full max-w-sm">
         <h1 className="text-2xl font-semibold text-center mb-2">
-          Create your account
+          {t("loginTitle")}
         </h1>
         <p className="text-zinc-500 text-center mb-8">
-          Register to start tracking your safety test results.
+          {t("loginSubtitle")}
         </p>
-        <AuthForm mode="signup" />
+        <AuthForm mode="login" />
         <p className="text-sm text-zinc-500 text-center mt-6">
-          Already have an account?{" "}
-          <Link href="/login" className="text-zinc-900 font-medium hover:underline">
-            Sign in
+          {t("noAccount")}{" "}
+          <Link href="/signup" className="text-zinc-900 font-medium hover:underline">
+            {t("signUpLink")}
           </Link>
         </p>
       </div>

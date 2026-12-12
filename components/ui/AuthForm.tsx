@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState } from "react";
+import { useTranslations } from "next-intl";
 import { login, signup } from "@/app/actions/auth";
 
 type AuthFormProps = {
@@ -8,6 +9,7 @@ type AuthFormProps = {
 };
 
 export function AuthForm({ mode }: AuthFormProps) {
+  const t = useTranslations("auth");
   const isLogin = mode === "login";
   const action = isLogin ? login : signup;
   const [state, formAction, pending] = useActionState(action, undefined);
@@ -17,13 +19,12 @@ export function AuthForm({ mode }: AuthFormProps) {
       {!isLogin && (
         <div>
           <label htmlFor="name" className="block text-sm font-medium mb-1">
-            Name
+            {t("nameLabel")}
           </label>
           <input
             id="name"
             name="name"
             type="text"
-            placeholder="Jane Doe"
             className="w-full rounded-lg border border-zinc-300 px-3 py-2 text-sm"
           />
           {state?.errors?.name && (
@@ -34,13 +35,12 @@ export function AuthForm({ mode }: AuthFormProps) {
 
       <div>
         <label htmlFor="email" className="block text-sm font-medium mb-1">
-          Email
+          {t("emailLabel")}
         </label>
         <input
           id="email"
           name="email"
           type="email"
-          placeholder="jane@example.com"
           className="w-full rounded-lg border border-zinc-300 px-3 py-2 text-sm"
         />
         {state?.errors?.email && (
@@ -50,18 +50,16 @@ export function AuthForm({ mode }: AuthFormProps) {
 
       <div>
         <label htmlFor="password" className="block text-sm font-medium mb-1">
-          Password
+          {t("passwordLabel")}
         </label>
         <input
           id="password"
           name="password"
           type="password"
-          placeholder="••••••••"
           className="w-full rounded-lg border border-zinc-300 px-3 py-2 text-sm"
         />
         {state?.errors?.password && (
           <div className="text-red-600 text-xs mt-1">
-            <p>Password must:</p>
             <ul className="list-disc list-inside">
               {state.errors.password.map((err) => (
                 <li key={err}>{err}</li>
@@ -78,9 +76,13 @@ export function AuthForm({ mode }: AuthFormProps) {
       <button
         type="submit"
         disabled={pending}
-        className="rounded-lg bg-foreground text-background px-4 py-2 text-sm font-medium hover:opacity-90 disabled:opacity-50"
+        className="rounded-lg bg-zinc-900 text-white px-4 py-2 text-sm font-medium hover:opacity-90 disabled:opacity-50"
       >
-        {pending ? "Please wait..." : isLogin ? "Sign In" : "Create Account"}
+        {pending
+          ? "..."
+          : isLogin
+            ? t("signInButton")
+            : t("signUpButton")}
       </button>
     </form>
   );
