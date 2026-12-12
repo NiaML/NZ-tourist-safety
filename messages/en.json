@@ -1,0 +1,69 @@
+{
+  "banner": {
+    "emergency": "Emergency? Call 111 — Police, Fire & Ambulance"
+  },
+  "nav": {
+    "signIn": "Sign in",
+    "signUp": "Sign up"
+  },
+  "home": {
+    "heroTitle": "Stay Safe in New Zealand",
+    "heroSubtitle": "Essential safety information for tourists — bush walks, beach hazards, road rules, and emergency contacts across Aotearoa.",
+    "ctaGetStarted": "Get Started",
+    "ctaCall111": "🚨 Call 111 Now",
+    "emergencyTitle": "Emergency Numbers",
+    "callButton": "Call",
+    "contacts": {
+      "emergency": "Emergency",
+      "emergencyDesc": "Police · Fire · Ambulance",
+      "policeNonUrgent": "Police (non-urgent)",
+      "policeNonUrgentDesc": "Report non-emergency crimes",
+      "healthline": "Healthline",
+      "healthlineDesc": "24/7 free health advice"
+    },
+    "footer": "Safety guidance for travellers in NZ",
+    "courseSection": {
+      "title": "Defensive Driving Course",
+      "subtitle": "Learn New Zealand road rules with an interactive 3D driving simulator.",
+      "cta": "Start Learning"
+    }
+  },
+  "course": {
+    "title": "Defensive Driving Course",
+    "subtitle": "Master NZ road rules through theory and simulation",
+    "gamePlaceholder": "3D driving simulator loading area — Three.js will be mounted here",
+    "backHome": "← Back to Home",
+    "backToCourse": "Course Home",
+    "practiceTitle": "Practice Quiz",
+    "practiceDesc": "Shuffle questions, skip, get hints, and see instant feedback.",
+    "testTitle": "Mock Test",
+    "testDesc": "Exam simulation — no hints, submit answers, see your score at the end.",
+    "driveTitle": "Driving Simulator",
+    "driveDesc": "3D interactive road practice (coming soon).",
+    "driveSubtitle": "Practice in a realistic driving environment"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to your account to view your safety records.",
+    "signupTitle": "Create your account",
+    "signupSubtitle": "Register to start tracking your safety test results.",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "signInButton": "Sign In",
+    "signUpButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUpLink": "Sign up",
+    "signInLink": "Sign in",
+    "signedOut": "You have been signed out."
+  },
+  "errors": {
+    "notFoundTitle": "404",
+    "notFoundDesc": "This page could not be found.",
+    "notFoundCta": "Go home",
+    "somethingWrong": "Something went wrong",
+    "somethingWrongDesc": "An unexpected error occurred. Please try again.",
+    "tryAgain": "Try again"
+  }
+}

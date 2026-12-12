@@ -1,0 +1,69 @@
+{
+  "banner": {
+    "emergency": "紧急情况？请拨打 111 — 警察、消防及救护"
+  },
+  "nav": {
+    "signIn": "登录",
+    "signUp": "注册"
+  },
+  "home": {
+    "heroTitle": "在新西兰保持安全",
+    "heroSubtitle": "为游客提供的重要安全信息 — 丛林徒步、海滩危险、道路规则及新西兰各地的紧急联系方式。",
+    "ctaGetStarted": "立即开始",
+    "ctaCall111": "🚨 立即拨打 111",
+    "emergencyTitle": "紧急电话",
+    "callButton": "拨打",
+    "contacts": {
+      "emergency": "紧急",
+      "emergencyDesc": "警察 · 消防 · 救护",
+      "policeNonUrgent": "警察（非紧急）",
+      "policeNonUrgentDesc": "报告非紧急犯罪",
+      "healthline": "健康热线",
+      "healthlineDesc": "24/7 免费健康咨询"
+    },
+    "footer": "新西兰旅行者安全指南",
+    "courseSection": {
+      "title": "防御性驾驶课程",
+      "subtitle": "通过互动式 3D 驾驶模拟器学习新西兰道路规则。",
+      "cta": "开始学习"
+    }
+  },
+  "course": {
+    "title": "防御性驾驶课程",
+    "subtitle": "通过理论和模拟掌握新西兰道路规则",
+    "gamePlaceholder": "3D 驾驶模拟器加载区域 — Three.js 将挂载在此处",
+    "backHome": "← 返回首页",
+    "backToCourse": "课程首页",
+    "practiceTitle": "练习模式",
+    "practiceDesc": "乱序出题、可跳过、可看提示、即时反馈答案。",
+    "testTitle": "模拟考试",
+    "testDesc": "考试模拟 — 无提示，交卷后才显示成绩。",
+    "driveTitle": "驾驶模拟器",
+    "driveDesc": "3D 互动路面练习（即将上线）。",
+    "driveSubtitle": "在真实驾驶环境中练习"
+  },
+  "auth": {
+    "loginTitle": "欢迎回来",
+    "loginSubtitle": "登录您的账户以查看安全记录。",
+    "signupTitle": "创建账户",
+    "signupSubtitle": "注册以开始追踪您的安全测试结果。",
+    "nameLabel": "姓名",
+    "emailLabel": "邮箱",
+    "passwordLabel": "密码",
+    "signInButton": "登录",
+    "signUpButton": "创建账户",
+    "noAccount": "还没有账户？",
+    "hasAccount": "已有账户？",
+    "signUpLink": "注册",
+    "signInLink": "登录",
+    "signedOut": "您已成功退出登录。"
+  },
+  "errors": {
+    "notFoundTitle": "404",
+    "notFoundDesc": "此页面不存在。",
+    "notFoundCta": "返回首页",
+    "somethingWrong": "出现问题",
+    "somethingWrongDesc": "发生意外错误，请重试。",
+    "tryAgain": "重试"
+  }
+}
